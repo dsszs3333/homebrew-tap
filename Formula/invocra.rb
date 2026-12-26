@@ -1,8 +1,8 @@
 class Invocra < Formula
   desc "Terminal dashboard for GitLab CI/CD pipelines"
   homepage "https://github.com/dsszs3333/invocra"
-  url "https://github.com/dsszs3333/invocra/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "ef9e681ece2d5e2a1f1c003c25e1cd64ff2515ca96bc5da551c6b4f8c3aef2e5"
+  url "https://github.com/dsszs3333/invocra/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "cd3643828cd481a64abb7f2a5f2d3c1fbbb853d53b1c40cf9fc7d066c5a62037"
   license "MIT"
 
   depends_on "rust" => :build
